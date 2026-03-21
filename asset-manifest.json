@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/expense-tracker/static/css/main.b344d86d.css",
+    "main.js": "/expense-tracker/static/js/main.46c27600.js",
+    "static/js/239.014b4e5d.chunk.js": "/expense-tracker/static/js/239.014b4e5d.chunk.js",
+    "static/js/977.0c13b4b1.chunk.js": "/expense-tracker/static/js/977.0c13b4b1.chunk.js",
+    "static/js/732.56379cc9.chunk.js": "/expense-tracker/static/js/732.56379cc9.chunk.js",
+    "index.html": "/expense-tracker/index.html",
+    "main.b344d86d.css.map": "/expense-tracker/static/css/main.b344d86d.css.map",
+    "main.46c27600.js.map": "/expense-tracker/static/js/main.46c27600.js.map",
+    "239.014b4e5d.chunk.js.map": "/expense-tracker/static/js/239.014b4e5d.chunk.js.map",
+    "977.0c13b4b1.chunk.js.map": "/expense-tracker/static/js/977.0c13b4b1.chunk.js.map",
+    "732.56379cc9.chunk.js.map": "/expense-tracker/static/js/732.56379cc9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b344d86d.css",
+    "static/js/main.46c27600.js"
+  ]
+}
